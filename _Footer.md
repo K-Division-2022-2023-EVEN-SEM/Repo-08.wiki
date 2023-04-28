@@ -5,7 +5,7 @@
 SI.NO | Components or parts used | Mechanism/working principle identified | Links |   |  
 -- | -- | -- | -- | -- | --
 1 | Servo motor | It uses position feedback to control its motion and final | https://youtu.be/eMTXyl7tPEk |   |  
-  |   | position. The input to its control is assignal representing |   |   |  
+  |   | position. The input to its control is a signal representing |   |   |  
   |   | the position commanded for the output shaft. |   |   |  
   |   |   |   |   |  
 2 | Stepper  motor | By energizing each phase in sequence, the motor will | https://youtu.be/bpsg1JSLVQs |   |  
