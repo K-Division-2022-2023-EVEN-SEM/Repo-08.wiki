@@ -52,3 +52,23 @@ SI.NO | Components or parts used | Mechanism/working principle identified | Link
 
 <!--EndFragment-->
 </body>
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+sl.no | components or parts used | mechanism/ working principle identified | links
+-- | -- | -- | --
+  |   |   |  
+1 | Dc motor | Initiates the power to make rotates of card holder in order | https://youtu.be/QtOYimYpdUM
+  |   | to shuffle the cards |  
+  |   |   |  
+2 | LEDs | indicate the green light while shuffling cards (green led light) | https://youtu.be/2QHDgVWMdw4
+  |   |   |  
+  |   |   |  
+3 | wires | connect the motor and LED light | https://youtu.be/2QHDgVWMdw4
+  |   |   |  
+  |   |   |  
+4 | using Aurdino | input the written code gives output mechanism | https://youtu.be/Jej-r1I5Odc
+
+<!--EndFragment-->
+</body>
