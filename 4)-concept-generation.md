@@ -18,6 +18,9 @@ should shuffle the cards | sense the cards placed for shuffling
 >
 # function tree
 
+![Screenshot (8)](https://user-images.githubusercontent.com/130751501/236378667-5a735f6d-45a7-4604-9a36-9cff9ad50b05.png)
+
+
 #  Morphological Chart
 
 
