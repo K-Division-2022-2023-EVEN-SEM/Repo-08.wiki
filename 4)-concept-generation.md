@@ -1,4 +1,4 @@
-# list of function
+# A. list of function
 
 
 Functions from User Perspective | Functions from Designer perspective
@@ -16,12 +16,12 @@ should shuffle the cards | sense the cards placed for shuffling
   |  
 
 >
-# function tree
+# B. function tree
 
 ![Screenshot (8)](https://user-images.githubusercontent.com/130751501/236378667-5a735f6d-45a7-4604-9a36-9cff9ad50b05.png)
 
 
-#  Morphological Chart
+#  C. Morphological Chart
 
 
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
@@ -38,7 +38,7 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
   |   |   |   |   |  
 
 
-# Generated concept
+# D. Generated concept
 
 
 Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
