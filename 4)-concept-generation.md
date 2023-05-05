@@ -21,6 +21,7 @@ should shuffle the cards | sense the cards placed for shuffling
 </body>
 </html>
 # function tree
+![Screenshot (8)](https://user-images.githubusercontent.com/130751501/236377811-3782a67e-a0fd-4917-91dd-7b35d3a68699.png)
 
 # Morphological Chart
 <html>
