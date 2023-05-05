@@ -1,7 +1,5 @@
 # list of function
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 
 Functions from User Perspective | Functions from Designer perspective
 -- | --
@@ -17,15 +15,11 @@ should shuffle the cards | sense the cards placed for shuffling
 
   |  
 
-<!--EndFragment-->
-</body>
-</html>
+>
 # function tree
 
 #  Morphological Chart
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 -- | -- | -- | -- | -- | --
@@ -40,13 +34,9 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 9 | shuffling mode | sensor based | push button | voice command |  
   |   |   |   |   |  
 
-<!--EndFragment-->
-</body>
-</html>
-# Generated concepts
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+# Generated concept
+
 
 Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
 -- | -- | -- | -- | --
