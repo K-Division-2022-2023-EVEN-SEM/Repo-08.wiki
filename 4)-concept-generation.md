@@ -21,9 +21,8 @@ should shuffle the cards | sense the cards placed for shuffling
 </body>
 </html>
 # function tree
-![Screenshot (8)](https://user-images.githubusercontent.com/130751501/236377811-3782a67e-a0fd-4917-91dd-7b35d3a68699.png)
 
-# Morphological Chart
+#  Morphological Chart
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
@@ -44,4 +43,22 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 <!--EndFragment-->
 </body>
 </html>
-# g
+# Generated concepts
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+-- | -- | -- | -- | --
+Sense the card for shuffling. | ir sensor | ir sensor |   | proximity sensor
+Accept the cards for shuffling/intake of cards | input tray | input tray | input tray | input tray
+Shuffling of the cards |   | shuffling wheel | cam and follower | compartment
+store the cards | input tray | input tray | sorting | input tray
+Actuators | dc motor | dc motor |   | stepper m otor
+Dispense the shuffled cards in the collection tray | collection tray | collecting tray | sorting tray | collecting tray
+sound after shuffling is done | beep sound | buzzer | music | music
+shuffling mode | push button | sensor | button | sensor
+
+<!--EndFragment-->
+</body>
+</html>
