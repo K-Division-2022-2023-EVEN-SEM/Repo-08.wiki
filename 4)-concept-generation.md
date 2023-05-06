@@ -23,18 +23,7 @@ should shuffle the cards | sense the cards placed for shuffling
 
 #  C. Morphological Chart
 
-Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
--- | -- | -- | -- | -- | --
-1 | Shuffling of the cards | shuffling wheel | compartment | pushing |  
-2 | Accept the cards for shuffling | input tray | robotic arm |   |  
-3 | Sense the card for shuffling. | ir sensor | light | proximity sensor | ultrasonic sensor
-4 | offer  different modes of shuffling | clock wise | anti clockwise |   |  
-5 | notification | red |   |   |  
-6 | Actuators | dc motor | stepper motor | pmdc motor |  
-7 | Dispense the shuffled cards in the collection tray | Collection tray | Sorting tray |   |  
-8 | sound after shuulinf is done | beeep | buzzer |   |  
-9 | shuffling mode | sensor based | push button | voice command |  
-  |   |   |   |   |  
+![Screenshot_20230506-181700_Sheets](https://user-images.githubusercontent.com/130751501/236635645-cb9ac9ff-7d5f-4430-bf83-33526928bf5d.jpg)
 
 
 # D. Generated concept
