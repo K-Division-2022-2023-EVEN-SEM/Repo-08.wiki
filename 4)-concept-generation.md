@@ -39,22 +39,9 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 
 # D. Generated concept
 ## concept 1
+![shuffler](https://user-images.githubusercontent.com/130751501/236623276-d279a32a-b7b0-4b15-b3b9-e0641ff609f6.jpeg)
+
 ## concept 2
 ## concept 3
 ## concept 4
 
-
-Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
--- | -- | -- | -- | --
-Sense the card for shuffling. | ir sensor | ir sensor |   | proximity sensor
-Accept the cards for shuffling/intake of cards | input tray | input tray | input tray | input tray
-Shuffling of the cards |   | shuffling wheel | cam and follower | compartment
-store the cards | input tray | input tray | sorting | input tray
-Actuators | dc motor | dc motor |   | stepper m otor
-Dispense the shuffled cards in the collection tray | collection tray | collecting tray | sorting tray | collecting tray
-sound after shuffling is done | beep sound | buzzer | music | music
-shuffling mode | push button | sensor | button | sensor
-
-<!--EndFragment-->
-</body>
-</html>
