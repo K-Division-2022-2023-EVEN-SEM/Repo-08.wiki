@@ -39,9 +39,13 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 
 # D. Generated concept
 ## concept 1
-![shuffler](https://user-images.githubusercontent.com/130751501/236623276-d279a32a-b7b0-4b15-b3b9-e0641ff609f6.jpeg)
+![shuffler neha](https://user-images.githubusercontent.com/130751501/236623276-d279a32a-b7b0-4b15-b3b9-e0641ff609f6.jpeg)
 
 ## concept 2
 ## concept 3
 ## concept 4
+
+![shuffler aditya](https://user-images.githubusercontent.com/130751501/236623601-238d19b0-630f-491f-87c2-6ecbbe1eeec3.jpg)
+
+
 
