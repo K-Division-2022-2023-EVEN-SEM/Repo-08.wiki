@@ -23,7 +23,6 @@ should shuffle the cards | sense the cards placed for shuffling
 
 #  C. Morphological Chart
 
-
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 -- | -- | -- | -- | -- | --
 1 | Shuffling of the cards | shuffling wheel | compartment | pushing |  
