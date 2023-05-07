@@ -1,4 +1,4 @@
-# A. list of function
+# A. List of function
 
 
 Functions from User Perspective | Functions from Designer perspective
@@ -16,7 +16,7 @@ should shuffle the cards | sense the cards placed for shuffling
   |  
 
 >
-# B. function tree
+# B. Function Tree
 
 ![Screenshot (8)](https://user-images.githubusercontent.com/130751501/236378667-5a735f6d-45a7-4604-9a36-9cff9ad50b05.png)
 
@@ -27,16 +27,16 @@ should shuffle the cards | sense the cards placed for shuffling
 
 
 # D. Generated concept
-## concept 1
+## Concept 1
 ![shuffler neha](https://user-images.githubusercontent.com/130751501/236623276-d279a32a-b7b0-4b15-b3b9-e0641ff609f6.jpeg)
 
-## concept 2
+## Concept 2
 ![sunanada](https://user-images.githubusercontent.com/130751501/236669480-26478401-2156-46a0-a573-89e04050e1ee.jpg)
 
-## concept 3
+## Concept 3
 ![sarvotam Image 2023-05-07 at 12 18 06](https://user-images.githubusercontent.com/130751501/236662542-cd40b5ef-aac3-4037-8e30-53fa3f5aaeb1.jpg)
 
-## concept 4
+## Concept 4
 
 ![shuffler aditya](https://user-images.githubusercontent.com/130751501/236623601-238d19b0-630f-491f-87c2-6ecbbe1eeec3.jpg)
 
