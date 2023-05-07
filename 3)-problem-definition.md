@@ -46,7 +46,7 @@ sl no | Objectives from the client
 9 | What should be the working speed ?
 10 | Do you want to minimize the noise of the machiene?
 
-##  3.2.1  problem defination
+##  problem defination 1.1
 
 
 Design a semiautomatic shuffler machine , which can shuffle at a given time ,material should be made of the foam board or arcylic sheets,the size of machine should be portable it should be very user friendly,it should be very attractive in colour,it should be fast as much as possible and it should should have minimum noise.
@@ -63,7 +63,7 @@ SI no | Constraints
 5 | What is the durability of the machine?
   |  
 
-## 3.3.2  problem defination
+##  problem defination 1.2
 
 
 Design a semiautomatic shuffling machine ,which can shuffle 10-15 cards at a given time,material should be made of the foam board or arcylic sheets which should affordable i.e,<3000,the size of the machine should be portable and light in weight i.e 0.5kg to 1Kg,it should user friendly there should be minimum operations i.e 8-15 atttempts ,should be attractive in colour and as fast as much as possible and should have durability of 3 hours and it should have minimum noise. 
@@ -82,7 +82,7 @@ sl no | function
 8 | is there any sound after complition of shuffling?
 
 
-## 3.4.3  problem defination
+##  problem defination 1.3
 
 
 Design a semiautomatic shuffling machine ,which can shuffle 10-15 cards at a given time and should not be seen ,material should be made of the foam board or arcylic sheets which should affordable i.e,<3000,the size of the machine should be portable , light in weight i.e 0.5kg,it should user friendly there should be minimum operations i.e 8-15 atttempts ,should be attractive in colour ,should be able to dismental and as fast as much as possible and should have durability of 3 hours and it should have minimum noise. it should show  green for start and red for end of shuffling and should produce beep sound after complition. 
