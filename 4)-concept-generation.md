@@ -32,6 +32,8 @@ should shuffle the cards | sense the cards placed for shuffling
 
 ## concept 2
 ## concept 3
+![WhatsApp Image 2023-05-07 at 12 18 06](https://user-images.githubusercontent.com/130751501/236662542-cd40b5ef-aac3-4037-8e30-53fa3f5aaeb1.jpg)
+
 ## concept 4
 
 ![shuffler aditya](https://user-images.githubusercontent.com/130751501/236623601-238d19b0-630f-491f-87c2-6ecbbe1eeec3.jpg)
